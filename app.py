@@ -26,7 +26,7 @@ def main():
         for change in changes:
             print(change)
 
-        send_notification(changes)      # Discord
+        #send_notification(changes)      # Discord
         send_telegram(changes)          # Telegram
 
     else:
